@@ -7,7 +7,7 @@ import * as THREE from "three"
 
 // Animated Brain Logo Component
 function BrainLogo() {
-  const meshRef = useRef<THREE.Mesh>(null)
+  const meshRef = useRef<THREE.Group>(null)
   
   useFrame((state) => {
     if (meshRef.current) {
